@@ -1,6 +1,6 @@
 # Assignment 1: The Autonomous IT Support Agent
 
-An Interview Kickstart assignment. You build a small LLM agent that acts as a **Level 1 IT Incident Responder**. It uses OpenAI-style function calling, sent through [OpenRouter](https://openrouter.ai), to look into server problems and decide what to do about them.
+An IK Assignment You build a small LLM agent that acts as a **Level 1 IT Incident Responder**. It uses OpenAI-style function calling, sent through [OpenRouter](https://openrouter.ai), to look into server problems and decide what to do about them.
 
 When a user reports an issue, the agent:
 
